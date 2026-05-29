@@ -1,0 +1,11 @@
+cmake-build-*/
+.idea/
+
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.o
+*.obj
+*.d
