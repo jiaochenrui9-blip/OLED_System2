@@ -42,6 +42,17 @@ void Menu_ProcessKey(KeyEvent_t key, SystemData_t *data)
                     data->pwm_mode = PWM_MODE_POT;
                 }
             }
+            if (current_page == PAGE_UART && data != 0)
+            {
+               if (data->pwm_mode == PWM_MODE_POT)
+                 {
+                   data->pwm_mode = PWM_MODE_MANUAL;
+                }
+                else
+                {
+                    data->pwm_mode = PWM_MODE_POT;
+                 }
+        }
             break;
 
         case KEY_BACK:

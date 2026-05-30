@@ -233,7 +233,7 @@ int main(void)
         PWM_SetLedPercent(sys_data.pwm_percent);
       }
     }
-
+    
     if ((uint32_t)(now - uart_timer) >= 500)
     {
       uart_timer = now;
